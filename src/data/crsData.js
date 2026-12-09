@@ -176,14 +176,14 @@ export const nocTEER = [
 ];
 
 export const latestDraws = {
-  lastUpdated: "2026-12-08",
+  lastUpdated: "2026-12-09",
   generalProgram: [
+    { date: "2026-12-09", score: 550, invitations: 6000, program: "Canadian Experience Class" },
     { date: "2026-10-15", score: 519, invitations: 2500, program: "Canadian Experience Class" },
     { date: "2026-09-29", score: 518, invitations: 2000, program: "Canadian Experience Class" },
     { date: "2026-09-15", score: 519, invitations: 2000, program: "Canadian Experience Class" },
     { date: "2026-09-01", score: 521, invitations: 2000, program: "Canadian Experience Class" },
     { date: "2026-08-18", score: 523, invitations: 1000, program: "Canadian Experience Class" },
-    { date: "2026-08-05", score: 516, invitations: 3000, program: "Canadian Experience Class" },
   ],
   categoryBased: [
     { date: "2026-11-26", score: 547, invitations: 600, program: "STEM occupations," },
@@ -202,7 +202,7 @@ export const latestDraws = {
     { date: "2026-09-28", score: 725, invitations: 733, program: "Provincial Nominee Program" },
   ],
   pnpRanges: { low: 673, high: 772, note: "PNP candidates receive +600 CRS. Typical base: 80–250." },
-  averageCutoff: 519,
+  averageCutoff: 525,
 };
 
 export const pathways = {
