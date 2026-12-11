@@ -176,7 +176,7 @@ export const nocTEER = [
 ];
 
 export const latestDraws = {
-  lastUpdated: "2026-12-09",
+  lastUpdated: "2026-12-11",
   generalProgram: [
     { date: "2026-12-09", score: 550, invitations: 6000, program: "Canadian Experience Class" },
     { date: "2026-10-15", score: 519, invitations: 2500, program: "Canadian Experience Class" },
